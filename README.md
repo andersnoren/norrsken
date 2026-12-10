@@ -1,5 +1,14 @@
 # Norrsken
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/norrsken?label=WordPress.org)](https://wordpress.org/themes/norrsken/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/norrsken)](https://wordpress.org/themes/norrsken/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/norrsken)](https://wordpress.org/support/theme/norrsken/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-norrsken.andersnoren.se-1f1f1f)](https://norrsken.andersnoren.se/)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=norrsken)
+
 Norrsken is a simple block theme for blogs, with a stylish design inspired by the Aurora Borealis.
 
 ![Norrsken](https://github.com/andersnoren/norrsken/blob/main/screenshot.jpg)
@@ -7,7 +16,7 @@ Norrsken is a simple block theme for blogs, with a stylish design inspired by th
 You can download the latest stable release of Norrsken [from WordPress.org](https://wordpress.org/themes/norrsken/).
 
 ## Installing Norrsken
-1. Download the latest stable version of Norrsken through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Norrsken”. You can also download it from [WordPress.org](https://wordpress.org/themes/norrsken/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
